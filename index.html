@@ -521,6 +521,11 @@
   const dots = [...dotsWrap.querySelectorAll('.dot')];
 
   function setActive(i){
+    document.querySelectorAll('.video-stage iframe').forEach((iframe)=>{
+      if(iframe.contentWindow){
+        iframe.contentWindow.postMessage(JSON.stringify({method:'pause'}), 'https://player.vimeo.com');
+      }
+    });
     current = i;
     slides.forEach((slide,idx)=>slide.classList.toggle('text-active', idx===i));
     dots.forEach((d,idx)=>d.classList.toggle('active', idx===i));
@@ -538,7 +543,7 @@
   document.getElementById('nextBtn').addEventListener('click', ()=>goTo(current+1));
   document.getElementById('restartBtn').addEventListener('click', ()=>goTo(0));
 
-  const noAdvance = 'button, a, label, input, video, .navbtn, .dot';
+  const noAdvance = 'button, a, label, input, video, iframe, .navbtn, .dot';
   slidesWrap.addEventListener('click', (e)=>{
     if(e.target.closest(noAdvance)) return;
     const half = window.innerWidth * 0.35;
@@ -557,4 +562,4 @@
 </script>
 </body>
 </html>
-/*tổi 1 gay lắm*/
+/*dsasad*/
