@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bước 4 · Thành quả</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @view-transition{navigation:auto;}
+  ::view-transition-old(root){animation:page-exit .2s ease-out both;}
+  ::view-transition-new(root){animation:page-enter .36s cubic-bezier(.2,.7,.2,1) both;}
+  @keyframes page-exit{to{opacity:0;transform:translateY(-4px);}}
+  @keyframes page-enter{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+  :root{--cream:#FFFBF2;--cream-deep:#F7ECD3;--ink:#2B2420;--ink-soft:#5A5044;--green:#2B4F30;--amber:#C97C1F;--line:#E7DCC3;}
+  *{box-sizing:border-box;}
+  body{min-height:100vh;margin:0;padding:32px;background:linear-gradient(135deg,var(--cream),var(--cream-deep));color:var(--ink);font:18px/1.55 'Work Sans',sans-serif;display:grid;place-items:center;}
+  main{width:min(920px,100%);margin:auto;}
+  .back{display:inline-flex;align-items:center;gap:8px;margin-bottom:32px;color:var(--green);font-weight:700;text-decoration:none;}
+  .back:hover{text-decoration:underline;}
+  .kicker{color:var(--amber);font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;}
+  h1{margin:8px 0;color:var(--green);font:700 clamp(2rem,5vw,3.5rem)/1.1 'Fraunces',serif;}
+  .description{margin:0 0 24px;color:var(--ink-soft);}
+  .result-photo{margin:0;padding:16px;border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.72);box-shadow:0 20px 50px -35px rgba(43,36,32,.45);}
+  .result-photo img{display:block;width:100%;max-height:65vh;aspect-ratio:16/9;object-fit:contain;border-radius:14px;}
+  @media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation-duration:.2s;}}
+  @media(max-width:600px){body{padding:20px}.back{margin-bottom:24px}.result-photo{padding:10px;border-radius:18px}}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html?slide=8" id="back-button">← Quay lại slide quy trình</a>
+  <p class="kicker">Thành quả</p>
+  <h1>Bước 4 · Thành quả</h1>
+  <p class="description">Sản phẩm sau khi hoàn thành, bảo quản nơi khô thoáng và tiếp tục theo dõi.</p>
+  <figure class="result-photo">
+    <img src="../thanhqua/thanhqua.jpg" alt="Bình dứa thành phẩm sau khi lên men">
+  </figure>
+</main>
+<script>
+  document.getElementById('back-button').addEventListener('click', (event)=>{
+    event.preventDefault();
+    window.location.replace('../index.html?slide=8');
+  });
+</script>
+</body>
+</html>
