@@ -1794,6 +1794,63 @@
     .closing .btn{font-size:clamp(1.1rem,min(1.8vw,3vh),2rem); padding:16px 42px;}
   }
 </style>
+<style>
+  /* ===== Slide 4, 5, 6: chữ to & đậm hơn ===== */
+  /* Slide 4 – Thành viên & phân công */
+  .slide.team-slide h2.title{font-size:clamp(2.6rem,4.2vw,3.8rem); font-weight:800;}
+  .slide.team-slide .lede{font-size:clamp(1.2rem,2.4vh,1.5rem); font-weight:700; color:var(--ink);}
+  .slide.team-slide .tm-leader h3{font-size:clamp(2rem,4.6vh,2.8rem); font-weight:800;}
+  .slide.team-slide .tm-leader p{font-size:clamp(1.25rem,2.8vh,1.7rem); font-weight:700; color:var(--ink);}
+  .slide.team-slide .tm-leader p b{font-weight:800;}
+  .slide.team-slide .tm-tag{font-size:clamp(.95rem,1.9vh,1.15rem); font-weight:800;}
+  .slide.team-slide .tm-card h3{font-size:clamp(1.55rem,3.4vh,2.1rem); font-weight:800;}
+  .slide.team-slide .tm-card p{font-size:clamp(1.15rem,2.5vh,1.5rem); font-weight:700; line-height:1.35; color:var(--ink);}
+
+  /* Slide 5 – Nguyên liệu & dụng cụ */
+  .slide.ingredients-large h2.title{font-size:clamp(2.8rem,4.6vw,4.2rem); font-weight:800;}
+  .slide.ingredients-large .lede{font-size:clamp(1.3rem,2.6vh,1.7rem); font-weight:700; color:var(--ink);}
+  .slide.ingredients-large .ing-row{grid-template-columns:clamp(190px,17vw,300px) minmax(0,1fr); align-items:center;}
+  .slide.ingredients-large .ing-qty{font-size:clamp(2.2rem,4.6vh,3rem); font-weight:800;}
+  .slide.ingredients-large .ing-name{font-size:clamp(1.9rem,4vh,2.5rem); font-weight:800;}
+  .slide.ingredients-large .ing-desc{font-size:clamp(1.45rem,3vh,1.9rem); font-weight:700; line-height:1.4; color:var(--ink);}
+
+  /* Slide 6 – Dụng cụ & tác dụng (cỡ chữ & ô lớn cho màn TV) */
+  .slide.tools-slide h2.title{font-size:clamp(2.8rem,5.2vh,4.4rem); font-weight:800;}
+  .slide.tools-slide .tools-photo figcaption{font-size:clamp(1.3rem,2.8vh,1.9rem); font-weight:800;}
+  .slide.tools-slide .tg header h3{font-size:clamp(1.8rem,3.8vh,2.7rem); font-weight:800; line-height:1.2;}
+  .slide.tools-slide .tg header{padding-block:clamp(14px,2.6vh,26px); padding-inline:clamp(16px,1.6vw,28px);}
+  .slide.tools-slide .tg ul{padding-inline:clamp(16px,1.6vw,28px);}
+  .slide.tools-slide .tg li{padding-block:clamp(12px,2.2vh,22px);}
+  .slide.tools-slide .tg li b{font-size:clamp(1.75rem,3.7vh,2.6rem); font-weight:800; line-height:1.2;}
+  .slide.tools-slide .tg li span{font-size:clamp(1.4rem,2.9vh,2.05rem); font-weight:700; line-height:1.35; margin-top:4px; color:var(--ink);}
+  .slide.tools-slide .tg{border-radius:26px;}
+  @media (min-width:1200px){
+    .slide.tools-slide .wrap{max-width:min(1780px,100%);}
+    .slide.tools-slide .tools-layout{grid-template-columns:minmax(0,.7fr) minmax(0,2.3fr); gap:clamp(18px,2vw,40px); min-height:min(62vh,760px); align-items:stretch;}
+    .slide.tools-slide .tools-photo{align-self:stretch; justify-content:center;}
+    .slide.tools-slide .tools-groups{align-self:stretch; gap:clamp(14px,1.4vw,26px);}
+  }
+
+  /* Slide Tổng hợp: phần lede + các bước to & đậm hơn */
+  .recap-slide .lede{font-size:clamp(1.5rem,3.1vh,2.1rem); font-weight:700; opacity:1; max-width:none;}
+  .recap-slide ol.recap-steps{margin-top:clamp(16px,2.6vh,28px); margin-bottom:clamp(8px,1.4vh,16px);}
+  .recap-slide .recap-steps li{font-size:clamp(1.35rem,2.9vh,2rem); font-weight:800; gap:clamp(10px,1vh,14px); padding:clamp(8px,1.2vh,14px) clamp(18px,1.6vw,30px) clamp(8px,1.2vh,14px) clamp(8px,.8vw,14px);}
+  .recap-slide .recap-steps li b{font-size:.8em; font-weight:800;}
+  .recap-slide .benefit-grid{gap:clamp(14px,2vh,24px) clamp(14px,1.2vw,24px);}
+  .recap-slide .benefit{padding:clamp(16px,2.4vh,28px) clamp(18px,1.6vw,30px);}
+  .recap-slide .benefit .b-ico{font-size:clamp(1.15rem,2.3vh,1.5rem);}
+  .recap-slide .benefit h3{font-size:clamp(1.5rem,3.1vh,2.1rem); font-weight:800; line-height:1.2; margin-bottom:8px;}
+  .recap-slide .benefit p{font-size:clamp(1.2rem,2.5vh,1.65rem); font-weight:600; opacity:1; line-height:1.4;}
+  /* Slide Tổng hợp: còn 5 ô sau khi xoá "Lưu ý" -> xếp 3 + 2 cho kín hàng */
+  @media (min-width:1200px){
+    .recap-slide .benefit-grid{grid-template-columns:repeat(6,minmax(0,1fr));}
+    .recap-slide .benefit-grid .benefit{grid-column:span 2;}
+    .recap-slide .benefit-grid .benefit:nth-child(n+4){grid-column:span 3;}
+  }
+  @media (min-width:761px) and (max-width:1199px){
+    .recap-slide .benefit-grid .benefit:last-child{grid-column:1 / -1;}
+  }
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -2138,7 +2195,6 @@
         <div class="benefit"><div class="b-ico">03</div><h3>Hỗ trợ tiêu hóa (theo dân gian)</h3><p>Dân gian dùng rất ít sau bữa nhiều đạm, béo. Tác dụng này chưa được khoa học kiểm chứng đầy đủ.</p></div>
         <div class="benefit"><div class="b-ico">04</div><h3>Gia vị khi nấu ăn</h3><p>Dùng một chút để ướp, khử mùi tanh của thịt, cá và tạo hương cho món ăn.</p></div>
         <div class="benefit"><div class="b-ico">05</div><h3>Tận dụng dứa, giảm lãng phí</h3><p>Chế biến dứa chín dư hoặc khó bán thành sản phẩm dùng được lâu hơn.</p></div>
-        <div class="benefit benefit-warn"><div class="b-ico">⚠ LƯU Ý</div><h3>Không phải thuốc, không lạm dụng</h3><p>Rượu có cồn, dùng nhiều hại gan, tim mạch, thần kinh. Học sinh không uống; nhóm không nếm thử sản phẩm.</p></div>
       </div>
     </div>
   </section>
