@@ -1459,6 +1459,24 @@
   }
 </style>
 <style>
+  /* ===== Slide Nguyên lý lên men: chữ to và đậm hơn ===== */
+  .ferm-slide .lede{font-weight:600; color:var(--ink); font-size:clamp(1.15rem,min(1.9vw,3.4vh),1.6rem);}
+  .ferm-box h3{font-weight:800; font-size:clamp(1.5rem,min(2.5vw,4.6vh),2.2rem); line-height:1.15;}
+  .ferm-box p{font-weight:600; color:var(--ink); font-size:clamp(1.12rem,min(1.75vw,3.4vh),1.55rem); line-height:1.35;}
+  .ferm-arrow{font-weight:800;}
+  .ferm-eq{font-weight:800; font-size:clamp(1.6rem,min(2.5vw,4.8vh),2.4rem);}
+  .ferm-eq small{font-weight:700; opacity:1; font-size:clamp(.95rem,min(1.3vw,2.6vh),1.2rem);}
+  .ferm-note b{font-weight:800; font-size:clamp(1.3rem,min(2vw,3.9vh),1.8rem);}
+  .ferm-note span{font-weight:600; color:var(--ink); font-size:clamp(1.08rem,min(1.65vw,3.2vh),1.45rem); line-height:1.35;}
+  @media (min-width:1200px){
+    .ferm-flow{margin-top:clamp(10px,2.4vh,22px);}
+    .ferm-box{padding:clamp(10px,2vh,18px) 20px;}
+    .ferm-eq{margin-top:clamp(10px,2.2vh,20px); padding:clamp(8px,1.6vh,14px) 34px;}
+    .ferm-notes{margin-top:clamp(10px,2.2vh,20px);}
+    .ferm-note{padding:clamp(10px,1.8vh,16px) 22px;}
+  }
+</style>
+<style>
   .toc-item{cursor:pointer;}
   .toc-item:focus-visible{outline:3px solid var(--y3,#F2B630); outline-offset:3px;}
 </style>
@@ -2005,7 +2023,7 @@
       <h2 class="title">Nguyên liệu &amp; dụng cụ</h2>
       <p class="lede">Thông tin được đối chiếu với đề cương nhóm; mọi thao tác theo hướng dẫn của giáo viên.</p>
       <div class="ing-table">
-        <div class="ing-row"><div class="ing-qty">2 quả</div><div><div class="ing-name">Dứa chín tự nhiên</div><div class="ing-desc">Quả tươi, mắt thưa, vỏ vàng đều.</div></div></div>
+        <div class="ing-row"><div class="ing-qty">2 quả</div><div><div class="ing-name">Dứa chín tự nhiên</div><div class="ing-desc">Quả tươi, đã gọt vỏ, loại bỏ mắt.</div></div></div>
         <div class="ing-row"><div class="ing-qty">500 g</div><div><div class="ing-name">Đường Saccharose</div><div class="ing-desc">Ghi rõ loại nguyên liệu thực tế đã sử dụng.</div></div></div>
         <div class="ing-row"><div class="ing-qty">1 bình</div><div><div class="ing-name">Bình thủy tinh</div><div class="ing-desc">Đã rửa nước nóng sạch; dung tích 1,5 lít và phơi khô ráo.</div></div></div>
       </div>
@@ -2035,7 +2053,7 @@
         <div class="ferm-arrow" aria-hidden="true">→</div>
         <div class="ferm-box"><h3>Rượu etylic + khí CO₂</h3><p>Sản phẩm tạo ra, kèm theo một ít năng lượng.</p></div>
       </div>
-      <div class="ferm-eq">C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + năng lượng<small>Glucozơ → rượu etylic + khí cacbonic</small></div>
+      <div class="ferm-eq">C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ <small>Glucose → ethylic alcohol + carbon dioxide</small></div>
       <div class="ferm-notes">
         <div class="ferm-note"><b>Bọt khí chính là CO₂</b><span>Khí thoát ra khiến bình sủi bọt, giải thích hiện tượng quan sát được ở những ngày đầu.</span></div>
         <div class="ferm-note"><b>Không đậy kín bình</b><span>Khí sinh ra cần chỗ thoát, nếu đậy kín có thể làm bình bị nén áp suất, rất nguy hiểm.</span></div>
